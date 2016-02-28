@@ -86,3 +86,12 @@ s
 - Submit the package at https://packagist.org/packages/submit
 - Add at least one more maintainer from the Admins team
 - Enable the web hook on Github using your Packagist API key
+
+### Codedoc
+
+- Go to https://codedoc.pub/ and choose the "Automatic" tab
+- Set the "Source dir" to `/src`
+- Set the "Title" to the package name, eg "Equip Package"
+- Copy the generated "Payload URL"
+- Follow the instructions to adding the webhook
+  - *Choose the "Just the push event" option when you setup up the webhook*
