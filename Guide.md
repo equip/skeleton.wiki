@@ -73,6 +73,13 @@ s
 ### PullApprove
 
 - Enable reviews on the new repository at https://pullapprove.com/choose-repo/
+- Enable branch protection for the `master` branch on Github:
+  - Go to Settings -> Branches
+  - Choose branch "master"
+  - Enable the "Protect this branch" option
+  - Enable the "Require status checks to pass before merging" option
+    - _Do **not** enable the "Include administrators" option!_
+  - Enable Travis and PullApprove as required
 
 ### Packagist
 
