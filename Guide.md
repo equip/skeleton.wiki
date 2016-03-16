@@ -23,6 +23,8 @@ Next, replace all of the package variables. The following variables are defined 
 - `:year` the year the package was created
 - `:author` the author of the package
 - `:twitter` the author's Twitter username
+- `:owner` the author's full name
+- `:namespace' the sub-namespace of the package
 
 For example:
 
