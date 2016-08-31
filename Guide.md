@@ -62,7 +62,6 @@ Finally, the following services need to be configured by adding the new package.
 ### Scrutinizer
 
 - Add the new repository at https://scrutinizer-ci.com/g/new
-- Associate the new repository at https://scrutinizer-ci.com/organizations/equip/repositories
 - Enable the "Default Config" shared configuration at https://scrutinizer-ci.com/g/equip/PKG/settings/build-configs
 
 ### Travis
