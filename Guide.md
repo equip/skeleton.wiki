@@ -24,7 +24,8 @@ Next, replace all of the package variables. The following variables are defined 
 - `:author` the author of the package
 - `:twitter` the author's Twitter username
 - `:owner` the author's full name
-- `:namespace' the sub-namespace of the package
+- `:author` the author's full name
+- `:namespace` the sub-namespace of the package
 
 For example:
 
@@ -61,8 +62,7 @@ Finally, the following services need to be configured by adding the new package.
 ### Scrutinizer
 
 - Associate the new repository at https://scrutinizer-ci.com/organizations/equip/repositories
-- Enable the "Default Config" shared configuration at https://scrutinizer-ci.com/g/equip/PKG/settings/build-config
-s
+- Enable the "Default Config" shared configuration at https://scrutinizer-ci.com/g/equip/PKG/settings/build-configs
 
 ### Travis
 
